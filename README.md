@@ -4,6 +4,27 @@ React survey with Vercel Functions for collecting responses and generating the
 participant reflection. Local development and production both use the handlers
 in `api/`; there is no separate local API implementation.
 
+## Questionnaire
+
+This repository contains the trilingual NYSC youth school-to-work
+transition survey used in the ICCDA 2026 paper "Youth Circles: From a
+Small Mixed-Type Survey to Evidence-Grounded Programme Matching for a
+National Youth Agency" (paper TN2029).
+
+- Questions, routing and skip logic: `src/data/questions.js`
+- Answer options: `src/data/options.js`
+- Section labels and order: `src/data/sections.js`
+- Numeric answer limits: `src/data/validationRules.js`
+- Wording in English, Sinhala and Tamil: `src/translations/en.js`,
+  `src/translations/si.js`, `src/translations/ta.js`
+- Personalised Reflection Journey: `story/`
+
+The questions on education, work and job search follow the ILO
+School-to-Work Transition Survey youth questionnaire, lightly reworded
+for online self-completion; questions based on Bourdieu's forms of
+capital and self-determination theory extend it. No survey responses
+are included in this repository.
+
 ## Setup
 
 1. Install dependencies:
